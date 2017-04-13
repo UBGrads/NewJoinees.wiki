@@ -6,7 +6,7 @@
 ## Quick Links   
 Roomate Finder / Introductory Google Form: <http://bit.ly/UB17Roommate>   
 Responses to Roomate Finder Form: <http://bit.ly/UBresponses>
-
+Official [New International Student Guide](http://wings.buffalo.edu/intlservices/documents/NewInternationalStudentGuide-2017.pdf)
 ## Communication channels
 ### Whatsapp Groups
 * CS Finalized: <https://chat.whatsapp.com/13PzvNRsZDy1VKCjsj9n7w>
