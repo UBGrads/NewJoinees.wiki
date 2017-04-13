@@ -9,9 +9,10 @@ Responses to Roomate Finder Form: <http://bit.ly/UBresponses>
 
 ## Communication channels
 ### Whatsapp Groups
-* TODO
+* CS Finalized: <https://chat.whatsapp.com/13PzvNRsZDy1VKCjsj9n7w>
+* CS Admits: <https://chat.whatsapp.com/8EMC9ksx9yJLY2ptpsseAc>
 
 ### Facebook Groups
-* Graduate Indian Students Union
-* UB Official group (required buffalo.edu email id)
-* UB Fall 17 Admit only group
+* [Graduate Indian Students Association](https://www.facebook.com/groups/ubgisa)
+* [University at Buffalo Community](https://www.facebook.com/groups/groupsatuatbuffalo) (UB Official group -- requires buffalo.edu email id)
+* [SUNY Buffalo Fall 17 Admit only](https://www.facebook.com/groups/1691151131177419/)
