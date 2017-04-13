@@ -1,7 +1,7 @@
 # Welcome to the NewJoinees wiki!
 
-[Checklist: Steps after getting an admit](google.com)   
-[FAQs](google.com)
+[Checklist: Steps after getting an admit](https://github.com/UBGrads/NewJoinees/wiki/Checklist-New-Admit)   
+[FAQs](https://github.com/UBGrads/NewJoinees/wiki/Frequently-Asked-Questions)
 
 ## Communication channels
 ### Whatsapp Groups
