@@ -1,6 +1,7 @@
 # Welcome to the NewJoinees wiki!
 
-### [Checklist: Steps after getting an admit](https://github.com/UBGrads/NewJoinees/wiki/Checklist-New-Admit) - in addition to offical [next steps](http://grad.buffalo.edu/apply/enroll/nextsteps.html).    
+### [Checklist: Steps after getting an admit](https://github.com/UBGrads/NewJoinees/wiki/Checklist-New-Admit) - in addition to offical [next steps](http://grad.buffalo.edu/apply/enroll/nextsteps.html).   
+### [Notes from Seniors](https://drive.google.com/open?id=0Bxg7QzpyTI4JR3AwclFRLWZROFU) 
 ### [FAQs](https://github.com/UBGrads/NewJoinees/wiki/Frequently-Asked-Questions)
 
 ## Quick Links   
