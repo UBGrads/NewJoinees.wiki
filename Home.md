@@ -17,6 +17,13 @@ Official [International Student Orientation](http://wings.buffalo.edu/intlservic
 ### Whatsapp Groups
 * CS Finalized: <https://chat.whatsapp.com/13PzvNRsZDy1VKCjsj9n7w>
 * CS Admits: <https://chat.whatsapp.com/8EMC9ksx9yJLY2ptpsseAc>
+* Admits Mumbai: <https://chat.whatsapp.com/LYOwGA6cfRF5IWLvEmTI4e>
+* CS Girly Special: <https://chat.whatsapp.com/8Fr9O7QRVwyDrWHfPUtFZK> 
+* Buffalo Tamil N : <https://chat.whatsapp.com/KBUp468efed9tszr2hyfY3> 
+* UB Karnataka : <https://chat.whatsapp.com/L0WP2ZDQlFmHNNiku2Cbc5> 
+* UB Kolkata : <https://chat.whatsapp.com/71jUiO2no0JLB9csZ0J06C> 
+* UB Pune : <https://chat.whatsapp.com/FY6Rw86NmFVGxhTq2hLm7h>
+* UB NCR Delhi : <https://chat.whatsapp.com/2tSfuJ3RqEpLxRkmg4wvtG> 
 
 ### Facebook Groups
 * [Graduate Indian Students Association](https://www.facebook.com/groups/ubgisa)
