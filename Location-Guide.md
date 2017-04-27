@@ -1,7 +1,7 @@
 # Where to live?
 ## North Campus vs South Campus
 
-  **Ans** - South Campus, its cheaper. it takes like 10-15 min to reach North campus by University bus(Stampede)
+  **Ans** - South Campus, its cheaper. it takes like 10-15 min to reach North campus by University bus (Stampede).
 
 ## Where in South Campus?
 
