@@ -3,7 +3,7 @@
 ### [Checklist: Steps after getting an admit](https://github.com/UBGrads/NewJoinees/wiki/Checklist-New-Admit) - in addition to offical [next steps](http://grad.buffalo.edu/apply/enroll/nextsteps.html).   
 ### [Notes from Seniors](https://drive.google.com/open?id=0Bxg7QzpyTI4JR3AwclFRLWZROFU) 
 ### [FAQs](https://github.com/UBGrads/NewJoinees/wiki/Frequently-Asked-Questions)
-### [Location Guide]
+### [Location Guide](https://github.com/UBGrads/NewJoinees/wiki/Location-Guide)
 
 ## Quick Links   
 Roomate Finder / Introductory Google Form: <http://bit.ly/UB17Roommate>   
