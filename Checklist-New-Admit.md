@@ -1,6 +1,6 @@
 0. Make up your mind. Compare your options with UB. Some resources: (TODO)
 1. [Deadline] Fill up the [Intent to Enroll Form](https://ub-gradeng.formstack.com/forms/cse_intent_to_enroll_form_fall2017) (you must have got the link in your congratulatory email) before the deadline mentioned in your email (deadlines vary).  
-2. [Blocking] Apply for loan if you need to and haven't already -- this is time consuming and a blocking point for further steps.  
+2. [Blocking] Apply for a loan if you need to and haven't already -- this is time-consuming and a blocking point for further steps.  
 3. Once you have enough proof ready (bank statements, loan approval doc), fill up the [International Student Financial Form](http://grad.buffalo.edu/content/dam/www/internationaladmissions/documents/Financial%20Forms/Financial_Form_Standard_Graduate-2017.pdf). Upload the scanned filled form, supporting proofs and passport scan to the application portal's documents section.  
 4. Find potential flatmates -- use the database, the various communication channels, etc -- and look for properties on these links.  
-5. Book your flights keeping in mind classes start from 28th August, and International Student Orientation is from 21st to 23rd August (you must reach well in time to be settled before 21st -- you don't want to miss the orientation).  
+5. Book your flights keeping in mind classes start from 28th August, and International Student Orientation is from 20th to 23rd August (you must reach well in time to be settled before 20th -- you don't want to miss the orientation).  
