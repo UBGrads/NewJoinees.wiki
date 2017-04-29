@@ -92,3 +92,7 @@
   We might get free food here too. its quite far away though.    
   Its right [here](https://goo.gl/maps/4amnbUBKyFx)    
   
+
+#Links
+http://ubrents.com/
+https://buffalo.craigslist.org/
