@@ -1,3 +1,4 @@
+[Original Transcript of Whatsapp Conversation](https://drive.google.com/file/d/0B8u8XADz9kHedjdqemE4b2h0UEU/view?usp=sharing) (Senior's msgs are higlighted in yellow) 
 # Where to live?
 ## North Campus vs South Campus
 
