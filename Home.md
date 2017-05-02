@@ -16,6 +16,7 @@ Official [International Student Orientation](http://wings.buffalo.edu/intlservic
 
 ## Communication channels
 ### Whatsapp Groups
+* UB Suny General Group: <https://chat.whatsapp.com/5k8OIz5m57e2IuAewtlW9e>
 * CS Finalized: <https://chat.whatsapp.com/13PzvNRsZDy1VKCjsj9n7w>
 * CS Admits: <https://chat.whatsapp.com/8EMC9ksx9yJLY2ptpsseAc>
 * Admits Mumbai: <https://chat.whatsapp.com/LYOwGA6cfRF5IWLvEmTI4e>
@@ -25,6 +26,7 @@ Official [International Student Orientation](http://wings.buffalo.edu/intlservic
 * UB Kolkata : <https://chat.whatsapp.com/71jUiO2no0JLB9csZ0J06C> 
 * UB Pune : <https://chat.whatsapp.com/FY6Rw86NmFVGxhTq2hLm7h>
 * UB NCR Delhi : <https://chat.whatsapp.com/2tSfuJ3RqEpLxRkmg4wvtG> 
+* Buffalo sassy spam (Random Discussions ): <https://chat.whatsapp.com/EftGOAtTYLRK3t7b3zDZH0> 
 
 ### Facebook Groups
 * [Graduate Indian Students Association](https://www.facebook.com/groups/ubgisa)
