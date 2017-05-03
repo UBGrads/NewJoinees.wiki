@@ -1,3 +1,8 @@
+# Helpful Links:
+[Responses](https://docs.google.com/spreadsheets/d/1YmgixhNWW3mSqQTQS5tYvTCqOtGvM-eO3n6VkHdhpcw/htmlview) to Accommodation Survey by present UB students.     
+[Housing Guide](http://www.gsa.buffalo.edu/gisa/housing.html) by Indian Graduate Student Association.   
+***
+# Location Guide walkthrough on whatsapp by Mythri et al
 [Original Transcript of Whatsapp Conversation](https://drive.google.com/file/d/0B8u8XADz9kHedjdqemE4b2h0UEU/view?usp=sharing) (Senior's msgs are higlighted in yellow) 
 # Where to live?
 ## North Campus vs South Campus
