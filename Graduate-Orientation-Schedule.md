@@ -10,7 +10,7 @@ Use your Person Number to register for orientation.
 
 ### Schedule - 
 
-![](https://ibb.co/hVeTLk)
+![](https://preview.ibb.co/nbZHD5/orientationsfall2017_UB.png)
 
 
  
