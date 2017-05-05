@@ -106,7 +106,7 @@ https://buffalo.craigslist.org/
 
 **QUESTIONS TO ASK YOUR POTENTIAL LANDLORD** 
 
- #Appliances and Furnishings 
+ # Appliances and Furnishings 
 
 1. Are appliances included and in good repair (stove, refrigerator, microwave, dishwasher)?
 
@@ -118,7 +118,7 @@ https://buffalo.craigslist.org/
 
 5. Are heating and cooling systems and hot water heater in good condition?
 
- #Utilities 
+ # Utilities 
 
 1. Are utilities covered in rent? 
 
@@ -132,7 +132,7 @@ https://buffalo.craigslist.org/
 
 2. Is there a street parking ban during winter months?
 
- Maintenance
+# Maintenance
 
 1. Will you supply garbage containers and recycling bins? Where are they stored?
 
