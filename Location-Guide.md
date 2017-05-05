@@ -102,3 +102,49 @@
 #Links
 http://ubrents.com/
 https://buffalo.craigslist.org/
+
+
+**QUESTIONS TO ASK YOUR POTENTIAL LANDLORD** 
+
+ #Appliances and Furnishings 
+
+1. Are appliances included and in good repair (stove, refrigerator, microwave, dishwasher)?
+
+2. Is the unit furnished?
+
+3. Is there laundry on-site? Is it coin-operated?
+
+4. Where are the circuit breakers or fuse box?
+
+5. Are heating and cooling systems and hot water heater in good condition?
+
+ #Utilities 
+
+1. Are utilities covered in rent? 
+
+2. Which utility companies do you use?
+
+3. What are average monthly costs for utilities? (Ask for copies of the bills from the previous tenants or contact the utility companies yourself.)
+
+ #Parking 
+
+1. If there is not off-street parking, is there on-street parking and does it alternate?
+
+2. Is there a street parking ban during winter months?
+
+ Maintenance
+
+1. Will you supply garbage containers and recycling bins? Where are they stored?
+
+2. When is garbage collected?
+
+3. Who is going to cut the grass, shovel the snow and take out the trash? Will your landlord take care of this or will it be your responsibility?
+
+4. Do you live nearby? Can you quickly respond to emergencies?
+
+# Safety 
+
+1. Can I have a copy of the certificate of occupancy? Look for one that is less than three years old. (A certificate of occupancy demonstrates that the apartment has been inspected by a certified inspector in the last three years.)
+
+2. Move-In Date
+If you sign a lease in April for an apartment August 1st, how will you be certain the apartment will be ready to move into on time? How will the landlord be held accountable for any repairs needed prior to your moving in?⁠⁠⁠⁠
