@@ -104,9 +104,9 @@ http://ubrents.com/
 https://buffalo.craigslist.org/
 
 
-**QUESTIONS TO ASK YOUR POTENTIAL LANDLORD** 
+# QUESTIONS TO ASK YOUR POTENTIAL LANDLORD
 
- # Appliances and Furnishings 
+ **Appliances and Furnishings**
 
 1. Are appliances included and in good repair (stove, refrigerator, microwave, dishwasher)?
 
@@ -118,7 +118,7 @@ https://buffalo.craigslist.org/
 
 5. Are heating and cooling systems and hot water heater in good condition?
 
- # Utilities 
+ **Utilities**
 
 1. Are utilities covered in rent? 
 
@@ -126,13 +126,13 @@ https://buffalo.craigslist.org/
 
 3. What are average monthly costs for utilities? (Ask for copies of the bills from the previous tenants or contact the utility companies yourself.)
 
- #Parking 
+ **Parking** 
 
 1. If there is not off-street parking, is there on-street parking and does it alternate?
 
 2. Is there a street parking ban during winter months?
 
-# Maintenance
+**Maintenance**
 
 1. Will you supply garbage containers and recycling bins? Where are they stored?
 
@@ -142,9 +142,43 @@ https://buffalo.craigslist.org/
 
 4. Do you live nearby? Can you quickly respond to emergencies?
 
-# Safety 
+**Safety** 
 
 1. Can I have a copy of the certificate of occupancy? Look for one that is less than three years old. (A certificate of occupancy demonstrates that the apartment has been inspected by a certified inspector in the last three years.)
 
 2. Move-In Date
 If you sign a lease in April for an apartment August 1st, how will you be certain the apartment will be ready to move into on time? How will the landlord be held accountable for any repairs needed prior to your moving in?⁠⁠⁠⁠
+
+# GRASS CUTTING/ SNOW REMOVAL
+
+1. If tenant agreed to do- They have to do it, no way out unless they talk to the landlord and come to a different agreement(Need to be verified while signing the lease agreement)
+
+2. If not done, city will fine the landlord and he can charge that fine + the cost of doing to the tenant
+
+3. If landlord agreed to do- They have to do it. If not done, tenants can complain to the city of Buffalo and they will take action.
+
+4. Always read the agreement and negotiate the terms with landlord⁠⁠⁠⁠
+
+# AVERAGE COST OF UTILITIES
+
+1. Electricity: $50 depending on usage
+
+2. Heating: $100 - $120 during winters depending on Usage, $50 during summer {subject to size of the house}
+
+3. Internet: $60 - $70 (Verizon, Time Warner)
+
+4. Water: $50
+
+# POTENTIAL ADDED EXPENSES
+
+1. Utilities (gas, electric, oil, water)
+2. Laundry
+3. Telephone
+4. Cable or satellite TV
+5. Internet
+6. Furniture (don’t just take mattresses and furniture you find on the curb, as they may be invested with bugs)
+7. Appliances
+8. Household goods (pots and pans, light bulbs, etc.)
+9. Sewer service
+10. Garbage pick-up
+11. Renters insurance
