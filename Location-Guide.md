@@ -29,6 +29,12 @@
   Tyler Street   
   Lisbon Avenue   
 
+### Crime Map -
+![](http://i.imgur.com/5tVhNA4.png)
+
+
+
+
 ### Things to remember - 
   Try to get Houses Closer to the University Bus stop which is right [here](https://goo.gl/maps/Got7tHLyWr42)    
 
@@ -176,7 +182,7 @@ If you sign a lease in April for an apartment August 1st, how will you be certai
 3. Telephone
 4. Cable or satellite TV
 5. Internet
-6. Furniture (don’t just take mattresses and furniture you find on the curb, as they may be invested with bugs)
+6. Furniture (don’t just take mattresses and furniture you find on the curb, as they may be infested with bugs)
 7. Appliances
 8. Household goods (pots and pans, light bulbs, etc.)
 9. Sewer service
