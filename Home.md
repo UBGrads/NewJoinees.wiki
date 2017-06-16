@@ -14,6 +14,8 @@ Official [International Student Orientation](http://wings.buffalo.edu/intlservic
 [Class Registation Details Fall 17 - Office of Registrar](http://registrar.buffalo.edu/registration/fall.php) -- Current students can register for classes from April 11th, but incoming international students can register only after the orientation, on an FCFS basis.    
 [Academic Calendar 2017-2018](http://registrar.buffalo.edu/calendars/academic/2017-18.php)    
 Optional Practical Training [OPT](http://wings.buffalo.edu/intlservices/documents/OptionalPracticalTraining-Pre-andPost-Completion-11-16.pdf)
+Responses to Flight Schedule Form: <http://bit.ly/2sGOEHJ>
+
 ## Communication channels
 ### Whatsapp Groups
 * UB Suny General Group: <https://chat.whatsapp.com/5k8OIz5m57e2IuAewtlW9e>
