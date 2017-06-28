@@ -55,4 +55,9 @@ Combinations of vaccines which are allowed:
 * Varicella, Hep A and MMR
 * Varicella and Hep A
 
+**6. How to send the report/form?**
+Carry it with yourselves to Buffalo,
+or
+Fax them at +1-(716)-829-2564
+
 **Have an atleast one copy of the form, in case there is any error it can be rectified then.**
