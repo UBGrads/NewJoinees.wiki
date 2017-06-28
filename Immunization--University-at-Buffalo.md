@@ -17,10 +17,13 @@ Link to Medical Form [download](http://www.buffalo.edu/content/dam/www/studentli
 
 **FAQs**
 1. What is the overall cost of each vaccine (in Rupees)?
-MMR- 150 per dose (covers Measles, Mumps and Rubella)
-Hepatitis A- 1400
-Hepatitis B- NA
-Tetanus - 20 
-Varicella - 1100
+* MMR- 150 per dose (covers Measles, Mumps and Rubella)
+* Hepatitis A- 1400
+* Hepatitis B- NA
+* Tetanus - 20 
+* Varicella - 1100
+
+2. How to administer each vaccine?
+
 
 
