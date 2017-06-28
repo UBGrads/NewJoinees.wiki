@@ -4,6 +4,7 @@
 ### [Notes from Seniors](https://drive.google.com/open?id=0Bxg7QzpyTI4JR3AwclFRLWZROFU) 
 ### [FAQs](https://github.com/UBGrads/NewJoinees/wiki/Frequently-Asked-Questions)
 ### [Housing + Location Guide](https://github.com/UBGrads/NewJoinees/wiki/Location-Guide)
+### [Immunization Process](https://github.com/UBGrads/NewJoinees/wiki/Immunization)
 
 ## Quick Links
 **[Immunization/Vaccination Requirements - UB ](https://github.com/UBGrads/NewJoinees/wiki/Immunization--University-at-Buffalo)**  
