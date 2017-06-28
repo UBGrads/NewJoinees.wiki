@@ -22,10 +22,16 @@ Link to Medical Form [download](http://www.buffalo.edu/content/dam/www/studentli
 * Hepatitis B- NA
 * Tetanus - 20 per dose
 * Varicella - 1100 per dose
+* Meningitis - 4K
 
 **2. How to administer each vaccine?**
 * MMR: In childhood everyone must have received one, back date the first vaccine and get the second shot/dose
 * Hep A: second dose 6 months after first one, back dating can work here
 * Hep B: Hopefully everybody would have received this (at school), just get it dated,, each every at month (3 shots)
+* Tetanus: a booster shot will work for 10 years
+* Varicella: mention the date when u contracted chicken pox, or take a shot and back-date (need to confirm)
+* HPV: NA
+
+
 
 
