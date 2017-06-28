@@ -31,11 +31,17 @@ Link to Medical Form [download](http://www.buffalo.edu/content/dam/www/studentli
 * Tetanus: a booster shot will work for 10 years
 * Varicella: mention the date when u contracted chicken pox, or take a shot and back-date (need to confirm)
 * HPV: NA
+
 **3. How to administer TB test?**
 Take PPD test. Takes 72 hours. Get the report (in english) at have it attached with the Immunisation form. If report is positive, doctor will ask for more test (discretion based). PPD may give false-positive test too, no need to worry.
-**4. How to fill the for**m?
+
+**4. How to fill the form?**
 * Mention the dates in the American standard form (mm/dd/yy). 
 * Doctor's sign will be needed once at the bottom right corner of the first page.
+* no proof for the vaccines are need, except for the report of the TB test
+* Those who are taking blood test for the previously administered vaccines they have to attach those reports too.
+
+5. 
 
 
 
