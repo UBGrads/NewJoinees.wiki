@@ -16,14 +16,16 @@ Link to Medical Form [download](http://www.buffalo.edu/content/dam/www/studentli
 * Tetanus
 
 **FAQs**
-1. What is the overall cost of each vaccine (in Rupees)?
+**1. What is the overall cost of each vaccine (in Rupees)?**
 * MMR- 150 per dose (covers Measles, Mumps and Rubella)
-* Hepatitis A- 1400
+* Hepatitis A- 1400 per dose
 * Hepatitis B- NA
-* Tetanus - 20 
-* Varicella - 1100
+* Tetanus - 20 per dose
+* Varicella - 1100 per dose
 
-2. How to administer each vaccine?
-
+**2. How to administer each vaccine?**
+* MMR: In childhood everyone must have received one, back date the first vaccine and get the second shot/dose
+* Hep A: second dose 6 months after first one, back dating can work here
+* Hep B: Hopefully everybody would have received this (at school), just get it dated,, each every at month (3 shots)
 
 
