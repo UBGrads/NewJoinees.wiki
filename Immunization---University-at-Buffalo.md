@@ -4,7 +4,7 @@ Link to Medical Form [download](http://www.buffalo.edu/content/dam/www/studentli
 
 **Required**
 * MMR
-* TB Test
+* TB Test ([Mantaux Test /  PPD](https://en.wikipedia.org/wiki/Mantoux_test))
 
 **Recommended**
 * Meningitis (can be waived off)
@@ -16,13 +16,14 @@ Link to Medical Form [download](http://www.buffalo.edu/content/dam/www/studentli
 * Tetanus
 
 **FAQs**
+
 **1. What is the overall cost of each vaccine (in Rupees)?**
 * MMR- 150 per dose (covers Measles, Mumps and Rubella)
 * Hepatitis A- 1400 per dose
 * Hepatitis B- NA
 * Tetanus - 20 per dose
 * Varicella - 1100 per dose
-* Meningitis - 4K
+* Meningitis - 4K (highly disputed, some got in 1K)
 
 **2. How to administer each vaccine?**
 * MMR: In childhood everyone must have received one, back date the first vaccine and get the second shot/dose
@@ -41,7 +42,13 @@ Take PPD test. Takes 72 hours. Get the report (in english) at have it attached w
 * no proof for the vaccines are need, except for the report of the TB test
 * Those who are taking blood test for the previously administered vaccines they have to attach those reports too.
 
-5. 
+5. Can two or more vaccines can be administered together?
+Live vaccines cant go together, for example, meningitis and MMR. 
+Combinations of vaccines which are allowed:
+* MMR and Hep A
+* Varicella, Hep A and MMR
+* Varicella and Hep A
+
 
 
 
