@@ -2,6 +2,12 @@ Link to website [Immunization and Meningitis Requirements](http://www.buffalo.ed
 
 Link to Medical Form [download](http://www.buffalo.edu/content/dam/www/studentlife/units/uls/student-health-services1/documents/health-background-form-2017.pdf)
 
+## Tl;dr
+Get MMR shot > back-date another MMR shot > get PPD TB test > get the report in english > fill the dates of respective vaccines in mm/dd/yyyy format > get the sign of the doctor at the bottom right corner of form, 1st page
+
+***
+
+
 **Required**
 * MMR
 * TB Test ([Mantaux Test /  PPD](https://en.wikipedia.org/wiki/Mantoux_test))
@@ -37,7 +43,7 @@ Link to Medical Form [download](http://www.buffalo.edu/content/dam/www/studentli
 Take PPD test. Takes 72 hours. Get the report (in english) at have it attached with the Immunisation form. If report is positive, doctor will ask for more test (discretion based). PPD may give false-positive test too, no need to worry.
 
 **4. How to fill the form?**
-* Mention the dates in the American standard form (mm/dd/yy). 
+* Mention the dates in the American standard form (mm/dd/yyyy). 
 * Doctor's sign will be needed once at the bottom right corner of the first page.
 * no proof for the vaccines are need, except for the report of the TB test
 * Those who are taking blood test for the previously administered vaccines they have to attach those reports too.
@@ -49,8 +55,4 @@ Combinations of vaccines which are allowed:
 * Varicella, Hep A and MMR
 * Varicella and Hep A
 
-**Have a atleast one copy of the form, in case there is any error it can be rectified then.**
-
-
-
-
+**Have an atleast one copy of the form, in case there is any error it can be rectified then.**
