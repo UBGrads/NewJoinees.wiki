@@ -49,6 +49,7 @@ Combinations of vaccines which are allowed:
 * Varicella, Hep A and MMR
 * Varicella and Hep A
 
+**Have a atleast one copy of the form, in case there is any error it can be rectified then.**
 
 
 
