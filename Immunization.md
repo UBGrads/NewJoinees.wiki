@@ -60,4 +60,4 @@ Skip the last part.
 During the Meetups organized by UB, we were asked not to physically mail the form since they tend not to reach the intended office.
 Instead, we're expected to either hand deliver it when we get there, or fax the form.
 
-There are online services that lest you upload scans of the form and report and send them as a fax to UB at +1-(716)-829-2564
+There are online services that let you upload scans of the form and report and send them as a fax to UB at +1-(716)-829-2564
