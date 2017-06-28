@@ -5,7 +5,8 @@
 ### [FAQs](https://github.com/UBGrads/NewJoinees/wiki/Frequently-Asked-Questions)
 ### [Housing + Location Guide](https://github.com/UBGrads/NewJoinees/wiki/Location-Guide)
 
-## Quick Links   
+## Quick Links
+**[Immunization/Vaccination Requirements - UB ](https://github.com/UBGrads/NewJoinees/wiki/Immunization--University-at-Buffalo)**  
 Roomate Finder / Introductory Google Form: <http://bit.ly/UB17Roommate>   
 Responses to Roomate Finder Form: <http://bit.ly/UBresponses>    
 Official [New International Student Guide](http://wings.buffalo.edu/intlservices/documents/NewInternationalStudentGuide-2017.pdf)    
