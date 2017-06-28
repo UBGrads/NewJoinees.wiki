@@ -6,14 +6,21 @@ Link to Medical Form [download](http://www.buffalo.edu/content/dam/www/studentli
 * MMR
 * TB Test
 
-**Recommended*
+**Recommended**
 * Meningitis (can be waived off)
 * Hep A
 * Hep B
-* Chicken Pox
+* Chicken Pox (Varicella)
 * MMR
 * HPV (only for girls)
 * Tetanus
 
 **FAQs**
+1. What is the overall cost of each vaccine (in Rupees)?
+MMR- 150 per dose (covers Measles, Mumps and Rubella)
+Hepatitis A- 1400
+Hepatitis B- NA
+Tetanus - 20 
+Varicella - 1100
+
 
