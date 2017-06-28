@@ -42,7 +42,7 @@ Take PPD test. Takes 72 hours. Get the report (in english) at have it attached w
 * no proof for the vaccines are need, except for the report of the TB test
 * Those who are taking blood test for the previously administered vaccines they have to attach those reports too.
 
-5. Can two or more vaccines can be administered together?
+**5. Can two or more vaccines can be administered together?**
 Live vaccines cant go together, for example, meningitis and MMR. 
 Combinations of vaccines which are allowed:
 * MMR and Hep A
