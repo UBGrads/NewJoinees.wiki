@@ -19,7 +19,7 @@ Official [New International Student Guide](https://www.buffalo.edu/content/dam/w
 Official [International Student Orientation](https://www.buffalo.edu/international-student-and-scholar-services/for-new-students/fall-orientation/Fall_Orientation_Graduate.html) Page    
 [Orientation Schedule - Tentative](https://www.buffalo.edu/content/dam/www/international-student-and-scholar-services/Fall%202018%20International%20Student%20Orientation-Graduate.pdf)   
 [Class Registation Details Fall 18 - Office of Registrar](http://registrar.buffalo.edu/registration/fall.php) -- Current students can register for classes from April 11th, but incoming international students can register only after the orientation, on an FCFS basis.    
-[Academic Calendar 2018-2019](http://registrar.buffalo.edu/calendars/academic/2018-19.php)
+[Academic Calendar 2018-2019](http://registrar.buffalo.edu/calendars/academic/2018-19.php)    
 Curricular Practical Training [CPT](https://www.buffalo.edu/international-student-and-scholar-services/immigration-visa/f-1-student/curricular-practical-training--cpt-.html)       
 Optional Practical Training [OPT](https://www.buffalo.edu/international-student-and-scholar-services/immigration-visa/f-1-student/optional-practical-training--opt-.html)  
 Provide Flight Schedule: https://goo.gl/forms/8xVib8grIgKqrQUg1    
