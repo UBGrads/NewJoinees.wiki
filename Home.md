@@ -18,8 +18,7 @@ Responses to Roomate Finder Form 2018: <https://goo.gl/GTzpba>
 Official [New International Student Guide](https://www.buffalo.edu/content/dam/www/international-student-and-scholar-services/New%20International%20Student%20Guide-Spring%202018.pdf)    
 Official [International Student Orientation](https://www.buffalo.edu/international-student-and-scholar-services/for-new-students/fall-orientation/Fall_Orientation_Graduate.html) Page    
 [Orientation Schedule - Tentative](https://www.buffalo.edu/content/dam/www/international-student-and-scholar-services/Fall%202018%20International%20Student%20Orientation-Graduate.pdf)   
-[Class Registation Details Fall 17 - Office of Registrar](http://registrar.buffalo.edu/registration/fall.php) -- Current students can register for classes from April 11th, but incoming international students can register only after the orientation, on an FCFS basis.    
-[Academic Calendar 2017-2018](http://registrar.buffalo.edu/calendars/academic/2017-18.php)
+[Class Registation Details Fall 18 - Office of Registrar](http://registrar.buffalo.edu/registration/fall.php) -- Current students can register for classes from April 11th, but incoming international students can register only after the orientation, on an FCFS basis.    
 [Academic Calendar 2018-2019](http://registrar.buffalo.edu/calendars/academic/2018-19.php)       
 Optional Practical Training [OPT](http://wings.buffalo.edu/intlservices/documents/OptionalPracticalTraining-Pre-andPost-Completion-11-16.pdf)  
 Provide Flight Schedule: https://goo.gl/forms/8xVib8grIgKqrQUg1    
