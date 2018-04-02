@@ -7,7 +7,7 @@
 ### [Immunization Process](https://github.com/UBGrads/NewJoinees/wiki/Immunization)
 
 ## Quick Links
-**[Immunization/Vaccination Requirements - UB ](http://www.buffalo.edu/studentlife/new-to-ub/before-you-arrive/immunization.html)**  
+**[Immunization/Vaccination Requirements - UB ](https://github.com/UBGrads/NewJoinees/wiki/Immunization---University-at-Buffalo)**  
 
 Roommate Finder / Introductory Google Form 2017: <http://bit.ly/UB17Roommate>   
 Responses to Roommate Finder Form 2017: <http://bit.ly/UBresponses> 
@@ -23,6 +23,7 @@ Official [International Student Orientation](https://www.buffalo.edu/internation
 [Academic Calendar 2018-2019](http://registrar.buffalo.edu/calendars/academic/2018-19.php)    
 Curricular Practical Training [CPT](https://www.buffalo.edu/international-student-and-scholar-services/immigration-visa/f-1-student/curricular-practical-training--cpt-.html)       
 Optional Practical Training [OPT](https://www.buffalo.edu/international-student-and-scholar-services/immigration-visa/f-1-student/optional-practical-training--opt-.html)  
+
 Provide Flight Schedule: https://goo.gl/forms/8xVib8grIgKqrQUg1    
 Responses to Flight Schedule Form: <http://bit.ly/2sGOEHJ>
 
