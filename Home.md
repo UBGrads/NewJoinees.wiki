@@ -7,12 +7,13 @@
 ### [Immunization Process](https://github.com/UBGrads/NewJoinees/wiki/Immunization)
 
 ## Quick Links
-**[Immunization/Vaccination Requirements - UB ](https://github.com/UBGrads/NewJoinees/wiki/Immunization--University-at-Buffalo)**  
-Roomate Finder / Introductory Google Form 2017: <http://bit.ly/UB17Roommate>   
-Responses to Roomate Finder Form 2017: <http://bit.ly/UBresponses> 
+**[Immunization/Vaccination Requirements - UB ](http://www.buffalo.edu/studentlife/new-to-ub/before-you-arrive/immunization.html)**  
 
-Roomate Finder / Introductory Google Form 2018: <https://goo.gl/tJn2Rw>   
-Responses to Roomate Finder Form 2018: <https://goo.gl/GTzpba> 
+Roommate Finder / Introductory Google Form 2017: <http://bit.ly/UB17Roommate>   
+Responses to Roommate Finder Form 2017: <http://bit.ly/UBresponses> 
+
+Roommate Finder / Introductory Google Form 2018: <https://goo.gl/tJn2Rw>   
+Responses to Roommate Finder Form 2018: <https://goo.gl/GTzpba> 
 
    
 Official [New International Student Guide](https://www.buffalo.edu/content/dam/www/international-student-and-scholar-services/New%20International%20Student%20Guide-Spring%202018.pdf)    
