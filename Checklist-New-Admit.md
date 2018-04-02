@@ -1,4 +1,4 @@
-0. Make up your mind. Compare your options with UB. Some resources: [USGradStudy] (https://play.google.com/store/apps/details?id=com.RushikV.USGradStudy)
+0. Make up your mind. Compare your options with UB. Some resources: [USGradStudy](https://play.google.com/store/apps/details?id=com.RushikV.USGradStudy)
 1. [Deadline] Fill up the [Intent to Enroll Form](https://ub-gradeng.formstack.com/forms/cse_intent_to_enroll_form_fall2018) (you must have got the link in your congratulatory email) before the deadline mentioned in your email (deadlines vary).  
 2. [Blocking] Apply for a loan if you need to and haven't already -- this is time-consuming and a blocking point for further steps.  
 3. Once you have enough proof ready (bank statements, loan approval doc), fill up the [International Student Financial Form](http://grad.buffalo.edu/content/dam/www/internationaladmissions/documents/Financial%20Forms/Financial_Form_Standard_Graduate-2017.pdf). Upload the scanned filled form, supporting proofs and passport scan to the application portal's documents section.  
