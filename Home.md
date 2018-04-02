@@ -15,7 +15,7 @@ Roomate Finder / Introductory Google Form 2018: <https://goo.gl/tJn2Rw>
 Responses to Roomate Finder Form 2018: <https://goo.gl/GTzpba> 
 
    
-Official [New International Student Guide](http://wings.buffalo.edu/intlservices/documents/NewInternationalStudentGuide-2017.pdf)    
+Official [New International Student Guide](https://www.buffalo.edu/content/dam/www/international-student-and-scholar-services/New%20International%20Student%20Guide-Spring%202018.pdf)    
 Official [International Student Orientation](http://wings.buffalo.edu/intlservices/grad_orientation.html) Page    
 [Orientation Schedule - Tentative](http://wings.buffalo.edu/intlservices/documents/Fall2017OrientationSchedule-Graduate.pdf)   
 [Class Registation Details Fall 17 - Office of Registrar](http://registrar.buffalo.edu/registration/fall.php) -- Current students can register for classes from April 11th, but incoming international students can register only after the orientation, on an FCFS basis.    
