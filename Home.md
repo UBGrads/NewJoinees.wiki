@@ -6,8 +6,11 @@
 ### [Housing + Location Guide](https://github.com/UBGrads/NewJoinees/wiki/Location-Guide)
 ### [Immunization Process](https://github.com/UBGrads/NewJoinees/wiki/Immunization)
 
-## Quick Links
-**[Immunization/Vaccination Requirements - UB ](https://github.com/UBGrads/NewJoinees/wiki/Immunization---University-at-Buffalo)**  
+## Quick Links  
+  
+**[Important Documents for Prospective Fall 18 Students](https://drive.google.com/open?id=1AYLwFklBDUygV2r6OVa-qBTeGQNpiyXu)**   
+
+[Immunization/Vaccination Requirements - UB ](https://github.com/UBGrads/NewJoinees/wiki/Immunization---University-at-Buffalo)    
 
 Roommate Finder / Introductory Google Form 2017: <http://bit.ly/UB17Roommate>   
 Responses to Roommate Finder Form 2017: <http://bit.ly/UBresponses> 
@@ -15,7 +18,6 @@ Responses to Roommate Finder Form 2017: <http://bit.ly/UBresponses>
 Roommate Finder / Introductory Google Form 2018: <https://goo.gl/tJn2Rw>   
 Responses to Roommate Finder Form 2018: <https://goo.gl/GTzpba> 
 
-   
 Official [New International Student Guide](https://www.buffalo.edu/content/dam/www/international-student-and-scholar-services/New%20International%20Student%20Guide-Spring%202018.pdf)    
 Official [International Student Orientation](https://www.buffalo.edu/international-student-and-scholar-services/for-new-students/fall-orientation/Fall_Orientation_Graduate.html) Page    
 [Orientation Schedule - Tentative](https://www.buffalo.edu/content/dam/www/international-student-and-scholar-services/Fall%202018%20International%20Student%20Orientation-Graduate.pdf)   
