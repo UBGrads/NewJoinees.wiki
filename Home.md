@@ -41,6 +41,7 @@ Responses to Flight Schedule Form: <http://bit.ly/2sGOEHJ>
 * CS Girly Special: <https://chat.whatsapp.com/8Fr9O7QRVwyDrWHfPUtFZK> 
 * Buffalo Tamil N : <https://chat.whatsapp.com/KBUp468efed9tszr2hyfY3> 
 * UB Karnataka : <https://chat.whatsapp.com/L0WP2ZDQlFmHNNiku2Cbc5> 
+* UB AP and Telangana : <https://chat.whatsapp.com/IKKGHr5JSIY4UHhiwZCVvv>
 * UB Kolkata : <https://chat.whatsapp.com/71jUiO2no0JLB9csZ0J06C> 
 * UB Pune : <https://chat.whatsapp.com/FY6Rw86NmFVGxhTq2hLm7h>
 * UB NCR Delhi : <https://chat.whatsapp.com/2tSfuJ3RqEpLxRkmg4wvtG> 
