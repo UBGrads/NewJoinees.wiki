@@ -26,7 +26,7 @@
   Winspear Avenue   
 
 ### Spots to avoid - 
-  Tyler Street (Refer map as not all blocks here are risky)   
+  Tyler Street (Refer map as not all the blocks here are risky)   
   Lisbon Avenue   
 
 ### Crime Map -
